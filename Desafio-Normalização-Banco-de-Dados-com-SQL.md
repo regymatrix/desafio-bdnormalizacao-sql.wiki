@@ -110,3 +110,34 @@ Observação: em uma reserva de 01/11 à 05/11, é contabilizado quatro diárias
   </body>
 <html>
 
+### INFORMAÇÕES IMPORTANTES
+
+Depois de normalizados, os dados devem estar relacionados com suas respectivas relações. As compras sempre deverão estar relacionadas aos clientes. Na reestruturação não poderá haver perda de compras e seus respectivos itens.
+
+
+### DataFiles
+   StoreRTD.sql (Faça o donwload do arquivo), ou cópia do repositório.
+
+### Entrega final do Desafio
+   Você não precisa entregar o desafio para correção. Vou deixar aqui a Rubrica dos pontos que podem ser avaliados, no entanto não se limite a essa lista. Tente fazer sempre o melhor.
+
+01	Banco de dados StoreRTD é criado com o script entregue pelo aluno automaticamente e sem nenhuma intervenção humana de ajuste em código.
+02	Tabela Cliente criada e com seus 4 campos definidos.
+03	Tipos de dados da tabela cliente para cada campo de acordo com o dicionário de dados..
+04	Tabela Compra criada e com seus 4 campos definidos.
+05	Tipos de dados da tabela Compra para cada campo de acordo com o dicionário de dados.
+06	O campo data da compra só aceita valores maiores ou igual a hoje (tabela compra)
+07	Na tabela ItensCompra o campo tipo de compra só aceita os valores  x ={individual, duplo, triplo} (Não considerar crianças)
+08	A tabela clientes contém todos os clientes existente na tabela origem Normalizacao
+09	A tabela compra contém todos as compras existente na tabela origem Normalizacao
+10	A tabela itensCompra contém todas os itens da compra existente na tabela origem Normalizacao
+
+
+###DICAS DE OURO
+Use a estratégia Insert - select para importar dados de uma tabela para outra. Você vai precisar transferir dados da tabela normalização para cliente, compra  e itenscompra.
+
+Veja exemplo no w3School: https://www.w3schools.com/sql/sql_insert_into_select.asp
+
+
+
+###Good Luck!
